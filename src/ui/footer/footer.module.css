@@ -1,0 +1,7 @@
+.footer {
+    background: var(--main-color);
+    color: var(--text-color);
+    padding: var(--offset);
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,45 @@
+.wrap,
+.fullWidthWrap {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.wrap {
+    display: inline-flex;
+}
+
+.fullWidthWrap {
+    display: flex;
+}
+
+.label,
+.hint {
+    margin: 0 4px;
+}
+
+.hint {
+    font-size: 11px;
+}
+
+.labelSuccess,
+.hintSuccess {
+    color: var(--success-color);
+}
+
+.labelError,
+.hintError {
+    color: var(--error-color);
+}
+
+.inputSuccess,
+.inputSuccess:hover,
+.inputSuccess:focus {
+    outline-color: var(--success-color);
+}
+
+.inputError,
+.inputError:hover,
+.inputError:focus {
+    outline-color: var(--error-color);
+}

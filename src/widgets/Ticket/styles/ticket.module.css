@@ -1,0 +1,15 @@
+.ticketWrap {
+    display: inline-flex;
+    margin: var(--offset) 0;
+    border: 5px solid var(--text-color);
+}
+
+.ticketNum {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    border-left: 5px solid var(--text-color);
+}

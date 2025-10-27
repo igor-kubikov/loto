@@ -1,42 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  --main-color: #2779a7;
+  --second-color: #49c5b6;
+  --light-color: #60B9CE;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  --text-color: #232323;
+  --border-color: #575757;
+  --border-color-light: #b3b3b3;
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
+  --success-color: #00ad4b;
+  --error-color: #e30000;
+
+  --offset: 16px;
+  --border-radius: 3px;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
   margin: 0;
+  min-height: 100vh;
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: normal;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--offset) 0;
+  min-height: 100%;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+.contentWrap {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
 }
